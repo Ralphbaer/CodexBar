@@ -1,0 +1,59 @@
+CodexBar.app 0.88.4 (185) on macOS 27.2.1 arm64
+Git revision 6132a6fc1e0dd892dca4137b90ad8bab5740359d
+Executable SHA-256 df47c6a2bd9a11a85e19030e373d3c6f2e19d6917a1ed2b468b70ff6f8340a4e
+
+Local ad-hoc debug bundle linked from the SwiftPM CodexBar target's object files.
+The app uses its own bundle ID, the normal app entry point, and no widget extension.
+The D next to the icon marks the debug app. No app source changes for recording.
+
+Each run starts the app with an isolated home and synthetic local history.
+Network and Keychain access were disabled. A stub Grok CLI supplies the weekly
+limit. The red Muse message is expected with Keychain disabled. The app still
+reads usage from disk. No live accounts or billing data are involved.
+
+The recorder verifies the app and its status item, presses the icon using macOS
+Accessibility, checks that the menu window stays present at every sample, and
+hovers over Cost. Only the icon and the menu area over a plain background are
+visible. GIFs play the frames in order at 3 fps with a pause on the last frame.
+The event excerpts below include local window numbers and zero-based frames.
+
+grok-menu.gif
+Grok initially shows $0.25 for 125K of 5M tokens. Two priced turns added while open bring it to $0.50 for 250K of 5.1M.
+Verified CodexBar.StatusItem.grok status item (517.0, 4.5, 55.0, 24.0)
+Opened 122207 (513.0, 34.0, 310.0, 513.0)
+Added two priced turns while open 4
+Hovered Cost (513.0, 352.0, 310.0, 24.0)
+Submenu opened 23 [122209, 122207]
+Finished. Same menu tracked true submenu true
+
+muse-small.gif
+Muse Code shows 2 tokens excluded from the $0.25 estimate.
+Verified CodexBar.StatusItem.muse status item (517.0, 4.5, 55.0, 24.0)
+Opened 122216 (513.0, 34.0, 310.0, 479.0)
+Hovered Cost (513.0, 342.0, 310.0, 24.0)
+Submenu opened 11 [122220, 122216]
+Finished. Same menu tracked true submenu true
+
+muse-30d.gif
+Muse Code with one malformed record shows $1.45 across 30 days.
+Verified CodexBar.StatusItem.muse status item (517.0, 4.5, 55.0, 24.0)
+Opened 122228 (513.0, 34.0, 310.0, 495.0)
+Hovered Cost (513.0, 358.0, 310.0, 24.0)
+Submenu opened 11 [122230, 122228]
+Finished. Same menu tracked true submenu true
+
+muse-7d.gif
+Seven days exclude the older $1.20 and retain $0.25 and the partial history warning.
+Verified CodexBar.StatusItem.muse status item (517.0, 4.5, 55.0, 24.0)
+Opened 122233 (513.0, 34.0, 310.0, 495.0)
+Hovered Cost (513.0, 358.0, 310.0, 24.0)
+Submenu opened 10 [122235, 122233]
+Finished. Same menu tracked true submenu true
+
+muse-1d.gif
+Today has only unpriced usage. Both views show 300K tokens without a dollar estimate.
+Verified CodexBar.StatusItem.muse status item (517.0, 4.5, 55.0, 24.0)
+Opened 122242 (513.0, 34.0, 310.0, 429.0)
+Hovered Cost (513.0, 292.0, 310.0, 24.0)
+Submenu opened 10 [122244, 122242]
+Finished. Same menu tracked true submenu true
