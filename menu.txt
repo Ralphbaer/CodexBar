@@ -1,0 +1,27 @@
+CodexBar 6132a6fc1e0dd892dca4137b90ad8bab5740359d
+macOS 27.2.1 · arm64 · SwiftPM debug
+Synthetic local history in an isolated AppKit harness
+
+Inline ["Estimate covers 125K of 5M tokens", "API-equivalent estimate · billing may differ"]
+Inline ["Estimate covers 250K of 5.1M tokens", "API-equivalent estimate · billing may differ"]
+Pricing note after second scan Estimate covers 250K of 5.1M tokens
+grok-card  opens=1 closes=1 tracking=true frames=12 singleWindow=true
+History Estimate covers 125K of 5M tokens
+grok-history  opens=1 closes=1 tracking=true frames=1 singleWindow=true
+Muse partial=false, 30d cost=Optional(1.45), 7d cost=Optional(0.25), 1d cost=nil
+Inline ["Tokens excluded from estimate · 2", "Last 7 days requests: 2 requests", "Estimated from local logs · may differ from your bill"]
+small-card  opens=1 closes=1 tracking=true frames=1 singleWindow=true
+History Tokens excluded from estimate · 2
+small-history  opens=1 closes=1 tracking=true frames=1 singleWindow=true
+Muse partial=true, 30d cost=Optional(1.45), 7d cost=Optional(0.25), 1d cost=nil
+Inline ["Partial estimate · Unpriced 1", "Partial local history · recorded token subtotal", "Last 7 days (partial) requests: 2 requests", "Estimated from local logs · may differ from your bill"]
+partial-card  opens=1 closes=1 tracking=true frames=1 singleWindow=true
+History Partial estimate · Unpriced 1
+Partial local history · recorded token subtotal
+partial-history  opens=1 closes=1 tracking=true frames=1 singleWindow=true
+Muse partial=true, 30d cost=Optional(1.45), 7d cost=Optional(0.25), 1d cost=nil
+Inline ["Local token history · dollar costs unavailable", "Partial local history · recorded token subtotal"]
+unpriced-card  opens=1 closes=1 tracking=true frames=1 singleWindow=true
+History Partial estimate · Unpriced 1
+Partial local history · recorded token subtotal
+unpriced-history  opens=1 closes=1 tracking=true frames=1 singleWindow=true

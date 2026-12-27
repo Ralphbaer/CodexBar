@@ -1,0 +1,42 @@
+# Complete scan
+$ codexbar cost --provider grok --days 7
+Grok Cost (API-rate estimate)
+Today: $0.25 · 5M tokens
+Last 7 days: $0.25 · 5M tokens
+Partial estimate: 1 recorded request had no price.
+The estimate covers 125,000 of 5,000,000 tokens.
+API-equivalent estimate · billing may differ
+
+# Partial scan
+$ codexbar cost --provider grok --days 7
+Grok Cost (API-rate estimate)
+Today: $0.25 · 5M tokens
+Last 7 days: $0.25 · 5M tokens
+Partial estimate: 1 recorded request had no price.
+Partial local history · recorded token subtotal
+API-equivalent estimate · billing may differ
+
+# Complete scan
+$ codexbar cost --provider muse --days 7
+Muse Code Cost (API-rate estimate)
+Today: — · 300K tokens
+Last 7 days: $0.25 · 362K tokens
+Partial estimate: 1 recorded request had no price.
+The estimate covers 62,500 of 362,500 tokens.
+Estimated from local logs · may differ from your bill
+
+# Partial scan
+$ codexbar cost --provider muse --days 7
+Muse Code Cost (API-rate estimate)
+Today: — · 300K tokens
+Last 7 days: $0.25 · 362K tokens
+Partial estimate: 1 recorded request had no price.
+Partial local history · recorded token subtotal
+Estimated from local logs · may differ from your bill
+
+# Entirely unpriced day
+$ codexbar cost --provider muse --days 1
+Muse Code Token History
+Today: 300K tokens
+Partial local history · recorded token subtotal
+Local token history · dollar costs unavailable
